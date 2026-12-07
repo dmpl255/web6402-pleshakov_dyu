@@ -1,0 +1,21 @@
+{
+  "/planets": {
+    "get": {
+      "data": [
+        { "id": "mercury", "name": "Меркурий", "diameter": 4879, "distance": 57.9, "moons": 0 },
+        { "id": "venus", "name": "Венера", "diameter": 12104, "distance": 108.2, "moons": 0 },
+        { "id": "earth", "name": "Земля", "diameter": 12742, "distance": 149.6, "moons": 1 },
+        { "id": "mars", "name": "Марс", "diameter": 6779, "distance": 227.9, "moons": 2 },
+        { "id": "jupiter", "name": "Юпитер", "diameter": 139822, "distance": 778.3, "moons": 115 },
+        { "id": "saturn", "name": "Сатурн", "diameter": 116464, "distance": 1426.7, "moons": 293 },
+        { "id": "uranus", "name": "Уран", "diameter": 50724, "distance": 2870.7, "moons": 29 },
+        { "id": "neptune", "name": "Нептун", "diameter": 49244, "distance": 4498.4, "moons": 16 }
+      ]
+    }
+  },
+  "/messages": {
+    "post": {
+      "data": { "success": true }
+    }
+  }
+}
